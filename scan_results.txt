@@ -1,0 +1,26 @@
+# Nmap 7.94SVN scan initiated Mon Aug 11 09:28:17 2025 as: /usr/lib/nmap/nmap --privileged -sS -oN scan_results.txt 192.168.59.0/24
+Nmap scan report for 192.168.59.1
+Host is up (0.00019s latency).
+All 1000 scanned ports on 192.168.59.1 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+MAC Address: 00:50:56:C0:00:08 (VMware)
+
+Nmap scan report for 192.168.59.2
+Host is up (0.00024s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE
+53/tcp open  domain
+MAC Address: 00:50:56:F7:D0:A2 (VMware)
+
+Nmap scan report for 192.168.59.254
+Host is up (0.00059s latency).
+All 1000 scanned ports on 192.168.59.254 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+MAC Address: 00:50:56:E1:D7:E2 (VMware)
+
+Nmap scan report for 192.168.59.128
+Host is up (0.0000020s latency).
+All 1000 scanned ports on 192.168.59.128 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+
+# Nmap done at Mon Aug 11 09:28:25 2025 -- 256 IP addresses (4 hosts up) scanned in 8.48 seconds
